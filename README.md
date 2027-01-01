@@ -1,4 +1,4 @@
-# HD Sentinel UI Linux
+# HD Sentinel UI for Linux
 
 <div align="center">
   <img src="img/main_img.png" alt="HD Sentinel UI" />
@@ -9,6 +9,10 @@ A native GTK4 / libadwaita desktop front-end for the [Hard Disk Sentinel Linux](
 The app displays disk health, S.M.A.R.T. attributes, temperatures and RAM module information in real time, using the official Hard Disk Sentinel binary as its data backend.
 
 ## Features
+
+<div align="center">
+  <img src="img/windows_img.png" alt="HD Sentinel UI" style="max-width: 50%; height: auto;"/>
+</div>
 
 - Disk overview with performance and health progress bars
 - Current temperature and maximum temperature over the entire disk lifespan
