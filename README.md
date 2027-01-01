@@ -1,5 +1,9 @@
 # HD Sentinel UI Linux
 
+<div align="center">
+  <img src="img/main_img.png" alt="HD Sentinel UI" />
+</div>
+
 A native GTK4 / libadwaita desktop front-end for the [Hard Disk Sentinel Linux](https://www.hdsentinel.com/hd_sentinel_linux.php) console tool. Built with TypeScript and React-style components using [GTKX](https://gtkx.dev), it renders as a fully native Linux application - no webview involved.
 
 The app displays disk health, S.M.A.R.T. attributes, temperatures and RAM module information in real time, using the official Hard Disk Sentinel binary as its data backend.
